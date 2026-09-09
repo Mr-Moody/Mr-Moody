@@ -32,7 +32,8 @@ Bar-accurate notation and a shared clock across every device in the room, held t
 </p>
 
 Unified pipeline for collecting, labelling, converting and training robot demonstration data across SmolVLA, Pi0, Pi0.5 and ACT. Extended with Qwen3-VL offline phase annotation. Industrial project with Extend Robotics.<br>
-<sub>`Python` `PyTorch` `VLA`</sub>
+
+`Python` `PyTorch` `VLA`
 
 
 ## **[NeMo-Ray - EE 4G Coverage & Resilience Digital Twin](https://github.com/Harrishayy/NeMo-Ray)** 🏆
@@ -42,6 +43,7 @@ Unified pipeline for collecting, labelling, converting and training robot demons
 </p>
 Winner, NVIDIA Hack for Impact. RF propagation modelling for the UK Emergency Services Network using Sionna RT and Nemotron.
 <br>
+
 <sub>`Sionna RT` `Nemotron` `Python`</sub>
 
 
@@ -55,7 +57,7 @@ Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Mult
 <br>
 
 <details>
-<summary><b>More Info →</b></summary>
+<summary><b>Expand for More Details</b></summary>
 
 - Architected a multi-package ROS2 Humble + micro-ROS stack supporting both physical and fully simulated launch.
 - Fused RPLidar A1 and Intel RealSense D455 through `rtabmap` to build a 3D map, then marked coordinates for autonomous point-to-point navigation.
@@ -65,7 +67,21 @@ Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Mult
 </details>
 
 <br>
+
 <sub>`ROS2 Humble` `Nav2` `SLAM` `Gazebo`</sub>
+
+
+## [Inverted Pendulum Balancing Robot](https://github.com/kishan-grewal/inverted-pendulum-cart)
+
+<p align="left">
+  <img src="assets/gifs/inverted_pendulum_disturbance.gif" alt="Inverted Pendulum Disturbance Demo" width="400"/>
+</p>
+
+Custom-built cart to stabilise an inverted pendulum.
+
+<sub>`LQR` `Kalkan Filter` `C++` `Arduino Giga R1`</sub>
+
+
 
 
 ## **[uncookd](https://github.com/Harrishayy/uncookd)** 🏆
@@ -74,6 +90,7 @@ Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Mult
   <img src="assets/gifs/Uncookd_demo.gif" alt="Uncookd Teacher Agent Whiteboard Demo for Probability Trees" width="400"/>
 </p>
 1st place, AgentVerse Hackathon — hosted by UCL, AWS, Anthropic, Cisco and EF.<br>
+
 <sub>`TypeScript` `Agents`</sub>
 
 <br>
