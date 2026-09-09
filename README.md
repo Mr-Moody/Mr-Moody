@@ -11,7 +11,7 @@
 
 ---
 
-### Now
+# Currently Working On
 
 **🎵 [CodaJam](https://codajam.com)** — the shared screen for live music. Synced charts for the band, lyrics for everyone else.
 
@@ -23,49 +23,60 @@ Bar-accurate notation and a shared clock across every device in the room, held t
 
 ---
 
-### Selected work
+# Projects
 
-<table>
-<tr><td width="50%" valign="top">
+## **[Fine Tuning SmolVLA for MSD Plug Insertion on Franka Panda](https://github.com/Mr-Moody/SmolVLA-Testing)**
 
-**[SmolVLA-Testing](https://github.com/Mr-Moody/SmolVLA-Testing)**<br>
-Unified pipeline for collecting, labelling, converting and training robot demonstration data across SmolVLA, Pi0, Pi0.5 and ACT. Extended with Qwen3-VL offline phase annotation.<br>
+<p align="left">
+  <img src="assets/gifs/smolvla_franka.gif" alt="SmolVLA deployed on Franka Panda for MSD plug insertion" width="400"/>
+</p>
+
+Unified pipeline for collecting, labelling, converting and training robot demonstration data across SmolVLA, Pi0, Pi0.5 and ACT. Extended with Qwen3-VL offline phase annotation. Industrial project with Extend Robotics.<br>
 <sub>`Python` `PyTorch` `VLA`</sub>
 
-</td><td width="50%" valign="top">
 
-**[NeMo-Ray](https://github.com/Harrishayy/NeMo-Ray)** 🏆<br>
-Winner, NVIDIA Hack for Impact. RF propagation modelling for the UK Emergency Services Network using Sionna RT and Nemotron.<br>
+## **[NeMo-Ray - EE 4G Coverage & Resilience Digital Twin](https://github.com/Harrishayy/NeMo-Ray)** 🏆
+
+<p align="left">
+  <img src="assets/gifs/NeMo-Ray_overview.gif" alt="NeMo-Ray rendering ray traced 4G network services" width="400"/>
+</p>
+Winner, NVIDIA Hack for Impact. RF propagation modelling for the UK Emergency Services Network using Sionna RT and Nemotron.
+<br>
 <sub>`Sionna RT` `Nemotron` `Python`</sub>
 
-</td></tr>
-<tr><td width="50%" valign="top">
 
-**MarshGazers — Autonomous Rover** 🏆<br>
-Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Multi-package ROS2 stack on Jetson Orin Nano with micro-ROS on custom STM32 hardware.<br>
-<sub>`ROS2 Humble` `Nav2` `SLAM` `Gazebo`</sub>
+## **MarshGazers - Autonomous Rover** 🏆
 
-</td><td width="50%" valign="top">
-
-**[uncookd](https://github.com/Harrishayy/uncookd)** 🏆<br>
-1st place, AgentVerse Hackathon — hosted by UCL, AWS, Anthropic, Cisco and EF.<br>
-<sub>`TypeScript` `Agents`</sub>
-
-</td></tr>
-</table>
-
-<details>
-<summary><b>More detail on the rover →</b></summary>
+<p align="left">
+  <img src="assets/gifs/MarshGazers_Rover.gif" alt="MarshGazers Rover Deployed at Airbus Mars Yard for UKSEDS Olympus Rover Trials" width="400"/>
+</p>
+Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Multi-package ROS2 stack on Jetson Orin Nano with micro-ROS on custom STM32 hardware.
 
 <br>
+
+<details>
+<summary><b>More Info →</b></summary>
 
 - Architected a multi-package ROS2 Humble + micro-ROS stack supporting both physical and fully simulated launch.
 - Fused RPLidar A1 and Intel RealSense D455 through `rtabmap` to build a 3D map, then marked coordinates for autonomous point-to-point navigation.
 - SmacPlanner2D for global routing, MPPI local controller for collision avoidance.
 - Tuned costmaps to catch rocks and 30° slopes without falsely marking sand dunes as obstacles — the hard part.
 - Modelled the Airbus Mars yard in Blender for the Gazebo terrain.
-
 </details>
+
+<br>
+<sub>`ROS2 Humble` `Nav2` `SLAM` `Gazebo`</sub>
+
+
+## **[uncookd](https://github.com/Harrishayy/uncookd)** 🏆
+
+<p align="left">
+  <img src="assets/gifs/Uncookd_demo.gif" alt="Uncookd Teacher Agent Whiteboard Demo for Probability Trees" width="400"/>
+</p>
+1st place, AgentVerse Hackathon — hosted by UCL, AWS, Anthropic, Cisco and EF.<br>
+<sub>`TypeScript` `Agents`</sub>
+
+<br>
 
 <details>
 <summary><b>Control systems &amp; hardware →</b></summary>
