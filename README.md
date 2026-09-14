@@ -81,21 +81,9 @@ Custom-built cart to stabilise an inverted pendulum.
 
 <sub>`LQR` `Kalkan Filter` `C++` `Arduino Giga R1`</sub>
 
-
-
-
-## **[uncookd](https://github.com/Harrishayy/uncookd)** 🏆
-
-<p align="left">
-  <img src="assets/gifs/Uncookd_demo.gif" alt="Uncookd Teacher Agent Whiteboard Demo for Probability Trees" width="400"/>
-</p>
-1st place, AgentVerse Hackathon — hosted by UCL, AWS, Anthropic, Cisco and EF.<br>
-
-<sub>`TypeScript` `Agents`</sub>
-
 <br>
 
-<details>
+<!-- <details>
 <summary><b>Control systems &amp; hardware →</b></summary>
 
 <br>
@@ -108,7 +96,7 @@ Custom-built cart to stabilise an inverted pendulum.
 
 **Smart Green Island Makeathon** — With MathWorks and Krones, automated a 6DoF igus arm across vacuum forming, drying and waxing stations for plant-fibre cup manufacturing.
 
-</details>
+</details> -->
 
 ---
 
