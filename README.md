@@ -52,23 +52,16 @@ Winner, NVIDIA Hack for Impact. RF propagation modelling for the UK Emergency Se
 <p align="left">
   <img src="assets/gifs/MarshGazers_Rover.gif" alt="MarshGazers Rover Deployed at Airbus Mars Yard for UKSEDS Olympus Rover Trials" width="400"/>
 </p>
-Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Multi-package ROS2 stack on Jetson Orin Nano with micro-ROS on custom STM32 hardware.
+Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Primary contributor of the rover's ROS 2 stack (Jetson Orin Nano + micro-ROS on the team's custom STM32 control PCB).
 
-<br>
+<p></p>
 
-<details>
-<summary><b>Expand for More Details</b></summary>
+- **Full-mission autonomy:** 15-step py_trees_ros behaviour tree that finds a flag, collects a sample, climbs a ramp, aligns on an AprilTag to deposit, and returns home, with per-step retries, safe halting and live step-jumping.
+- **Perception:** depth plane fitting + IMU incline sensing for ramp detection, AprilTag-corrected localisation, flag detection and a search pattern with a time limit.
+- **Navigation & estimation:** LiDAR-ICP SLAM (RTAB-Map), SmacPlanner2D + MPPI, depth-camera obstacle segmentation tuned to catch rocks and 30° slopes without flagging sand dunes; EKF fusing wheel odometry with two IMUs.
+- **Hardware integration:** micro-ROS over UART to STM32, a Jetson device-tree fix for a UART DMA bug, Fast DDS/Zenoh distributed setup; full Gazebo twin of the Airbus Mars Yard modelled in Blender.
 
-- Architected a multi-package ROS2 Humble + micro-ROS stack supporting both physical and fully simulated launch.
-- Fused RPLidar A1 and Intel RealSense D455 through `rtabmap` to build a 3D map, then marked coordinates for autonomous point-to-point navigation.
-- SmacPlanner2D for global routing, MPPI local controller for collision avoidance.
-- Tuned costmaps to catch rocks and 30° slopes without falsely marking sand dunes as obstacles — the hard part.
-- Modelled the Airbus Mars yard in Blender for the Gazebo terrain.
-</details>
-
-<br>
-
-<sub>`ROS2 Humble` `Nav2` `SLAM` `Gazebo`</sub>
+<sub>`ROS2 Humble` `Nav2` `py_trees` `RTAB-Map` `micro-ROS` `STM32` `Gazebo` `AprilTag`</sub>
 
 
 ## [Inverted Pendulum Balancing Robot](https://github.com/kishan-grewal/inverted-pendulum-cart)
@@ -79,7 +72,7 @@ Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Mult
 
 Custom-built cart to stabilise an inverted pendulum.
 
-<sub>`LQR` `Kalkan Filter` `C++` `Arduino Giga R1`</sub>
+<sub>`LQR` `Kalman Filter` `C++` `Arduino Giga R1`</sub>
 
 <br>
 
