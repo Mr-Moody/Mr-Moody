@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://linkedin.com/in/thomas-moody1"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="https://thomas-moody.com"><img src="https://img.shields.io/badge/Portfolio-0B5A63?style=for-the-badge" alt="Portfolio"></a>
   <a href="mailto:thomasmoody16@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
@@ -15,11 +16,11 @@
 
 **🎵 [CodaJam](https://codajam.com)** — the shared screen for live music. Synced charts for the band, lyrics for everyone else.
 
-Bar-accurate notation and a shared clock across every device in the room, held to sub-10ms drift with NTP-style server timestamps rather than relative beat counts. Three surfaces off one monorepo: Expo/React Native for performers, Next.js for the audience display, and a persistent Node WebSocket server doing the sync. Tiered content resolution falls back gracefully from full Guitar Pro tab → chord sheet → timestamped lyrics, so a session never dead-ends on a missing chart.
+Bar-accurate notation and a shared clock across every device in the room, designed for less than 10 ms of drift with NTP-style server timestamps rather than relative beat counts. Three surfaces off one monorepo: Expo/React Native for performers, Next.js for the audience display, and a persistent Node WebSocket server doing the sync. Tiered content resolution falls back gracefully from full Guitar Pro tab → chord sheet → timestamped lyrics, so a session never dead-ends on a missing chart.
 
 `Next.js` `Expo` `TypeScript` `Supabase` `Railway` `Upstash` `alphaTab` `Cloudflare`
 
-**🐈 Biorobotics Research @ UCL REBL** — EPSRC-funded work on whisker-based airflow sensing, asking what cheetah whisker density buys you over a domestic cat's. Carbon fibre whiskers on magnetic roots and a TPU flexure plate, nine MLX90393 magnetometers muxed through a PCA9548, Ridge regression and 1D-CNN models trained on wind tunnel episodes to resolve air speed and direction.
+**🐈 Biorobotics Research @ UCL REBL** — EPSRC-funded work on whisker-based airflow sensing, asking what cheetah whisker density buys you over a domestic cat's. Nine whiskers on magnetic roots, nine MLX90393 magnetometers muxed through a PCA9548, and Ridge regression and 1D-CNN models trained on desk-fan data. Carbon fibre whiskers and wind tunnel tests come next.
 
 ---
 
@@ -52,12 +53,12 @@ Winner, NVIDIA Hack for Impact. RF propagation modelling for the UK Emergency Se
 <p align="left">
   <img src="assets/gifs/MarshGazers_Rover.gif" alt="MarshGazers Rover Deployed at Airbus Mars Yard for UKSEDS Olympus Rover Trials" width="400"/>
 </p>
-Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Primary contributor of the rover's ROS 2 stack (Jetson Orin Nano + micro-ROS on the team's custom STM32 control PCB).
+Best Critical Design Review, UKSEDS Olympus Rover Trials (Advanced Stream). Autonomy Engineer in 2025/26, Team Lead for 2026/27. I built most of the navigation and autonomy, in ROS 2 on a Jetson Orin Nano, with micro-ROS on the team's custom STM32 control PCB.
 
 <p></p>
 
 - **Full-mission autonomy:** 15-step py_trees_ros behaviour tree that finds a flag, collects a sample, climbs a ramp, aligns on an AprilTag to deposit, and returns home, with per-step retries, safe halting and live step-jumping.
-- **Perception:** depth plane fitting + IMU incline sensing for ramp detection, AprilTag-corrected localisation, flag detection and a search pattern with a time limit.
+- **Perception:** depth plane fitting + IMU incline sensing for ramp detection, and AprilTag-corrected localisation using a teammate's tag detector.
 - **Navigation & estimation:** LiDAR-ICP SLAM (RTAB-Map), SmacPlanner2D + MPPI, depth-camera obstacle segmentation tuned to catch rocks and 30° slopes without flagging sand dunes; EKF fusing wheel odometry with two IMUs.
 - **Hardware integration:** micro-ROS over UART to STM32, a Jetson device-tree fix for a UART DMA bug, Fast DDS/Zenoh distributed setup; full Gazebo twin of the Airbus Mars Yard modelled in Blender.
 
@@ -81,7 +82,7 @@ Custom-built cart to stabilise an inverted pendulum.
 
 <br>
 
-**Inverse Pendulum Balancing Robot** — Stabilised a free-flowing inverted pendulum on a four-motor cart. Kalman filter state estimation from pendulum and motor encoders, LQR and pole placement control with cascaded velocity-tracking PIDs. Designed a custom KiCad PCB to convert 5V differential encoder signals to 3.3V single-ended so the Arduino Giga R1 could read them safely.
+**Inverse Pendulum Balancing Robot** — Stabilised a free-flowing inverted pendulum on a four-motor cart. Kalman filter state estimation from pendulum and motor encoders, LQR and pole placement control with cascaded velocity-tracking PIDs. Designed a custom PCB in Fusion Electronics to convert 5V differential encoder signals to 3.3V single-ended so the Arduino Giga R1 could read them safely.
 
 **Extend Robotics** — Built a VLA policy training pipeline end to end (teleoperation → cleaning → annotation → training → deployment) onto a Franka Emika Panda 7, fine-tuning SmolVLA, ACT and Pi0 for high-precision electrical plug insertion. Integrated safety tooling including a deadman's switch and bounded operating envelope.
 
